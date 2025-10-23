@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+#display{
+    width: 300px;
+    height: 50px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 30px;
+    border-style: none;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    box-shadow: 0px 0px 10px 8px rgb(184, 181, 181);
+}
+body{
+justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+}
+.parent{
+    display: flex;
+    width: 720px;
+    height: 400px;
+    background-color: rgb(242, 243, 244);
+    box-shadow: 0px 0px 25px 8px rgb(171, 171, 171);
+    row-gap: 20px;
+    border-radius: 60px;
+    
+}
+.buttons_parent{
+    display: flex;
+    height: 300px;
+    
+    width:300px ;
+    position: relative;
+    left:0px;
+    top: 50px;
+    column-gap: 20px;
+    
+
+    
+}
+#btn, #btn2,#btn3, #btn4, #btn5,#erase_btn{
+color: rgb(0, 0, 0);
+background-color: rgb(250, 249, 249);
+width: 60px;
+height: 60px;
+border-radius: 50%;
+font-size: 20px;
+border-style: none;
+ box-shadow: 0px 0px 14px 6px rgb(184, 181, 181);
+position:static;
+}
+#btn:active{
+width: 40px;
+height: 40px;
+}
+#btn2:active{
+width: 40px;
+height: 40px;
+}
+#btn3:active{
+width: 40px;
+height: 40px;
+}
+#btn4:active{
+width: 40px;
+height: 40px;
+} 
+#btn5:active{
+width: 40px;
+height: 40px;
+}
+#erase_btn:active{
+width: 40px;
+height: 40px;
+
+}
+#erase_btn{
+   
+margin-top: 20px;
+}
+.roll2{
+    display: flex;
+    flex-direction: column;
+ justify-content: center;
+ align-items: center;
+    width:60px;
+    height: 280px;
+    margin-top: 20px;
+    row-gap: 10px;
+   
+    
+
+}
+.top{
+   display: flex;
+  column-gap: 5px;
+  flex-direction: column;
+    width:390px ;
+    height: 300px;
+   align-items: center;
+   justify-content: center;
+   position: relative;
+    left:0px;
+    top: 50px;
+}
+</style>
+<body>
+    <div class="parent">
+        <div class="top">
+            <input id="display">
+         <button id="erase_btn" onclick="erase()">e</button>
+   
+   </div>
+   <div class="buttons_parent">
+    <div class="roll2">
+    <button id="btn" onclick="displayy(1)">1</button>
+    <button id="btn2" onclick="displayy(4)">4</button>
+    <button id="btn4" onclick="displayy(7)">7</button>
+    <button id="btn4" onclick="displayy('%')">%</button>
+     </div>
+      <div class="roll2">
+    <button id="btn" onclick="displayy(2)">2</button>
+    <button id="btn2" onclick="displayy(5)">5</button>
+    <button id="btn4" onclick="displayy(8)">8</button>
+    <button id="btn4" onclick="displayy(0)">0</button>
+    </div>
+     <div class="roll2">
+    <button id="btn" onclick="displayy(3)">3</button>
+    <button id="btn2" onclick="displayy(6)">6</button>
+    <button id="btn4" onclick="displayy(9)">9</button>
+     <button id="btn4" onclick="displayy('*')">*</button>
+    </div>
+      <div class="roll2">
+    <button id="btn" onclick="displayy('+')">+</button>
+    <button id="btn2" onclick="displayy('-')">-</button>
+    <button id="btn4" onclick="displayy('/')">/</button>
+     <button id="btn5" onclick="operation('=')">=</button>
+    
+    </div>
+    </div>
+    </div>
+</div>
+<script src="practise.js">
+ 
+</script>
+</body>
+</html>
